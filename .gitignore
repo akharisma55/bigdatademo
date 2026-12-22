@@ -1,0 +1,8 @@
+.venv/
+.ipynb_checkpoints/
+spark-tmp/
+data/repository_classifications/
+data/repository_metadata/
+data_clean/classifications_clean/*.crc
+data_clean/
+*.crc

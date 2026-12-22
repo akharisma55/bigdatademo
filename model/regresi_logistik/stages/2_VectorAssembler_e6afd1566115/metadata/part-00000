@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.VectorAssembler","timestamp":1797005245944,"sparkVersion":"3.5.3","uid":"VectorAssembler_e6afd1566115","paramMap":{"outputCol":"fitur_mentah","inputCols":["disk_usage_bytes","num_public_forks","num_pull_requests","num_issues","bahasa_vec"]},"defaultParamMap":{"outputCol":"VectorAssembler_e6afd1566115__output","handleInvalid":"error"}}

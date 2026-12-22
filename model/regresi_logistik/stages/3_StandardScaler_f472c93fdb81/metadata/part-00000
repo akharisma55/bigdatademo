@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StandardScalerModel","timestamp":1797005246065,"sparkVersion":"3.5.3","uid":"StandardScaler_f472c93fdb81","paramMap":{"withMean":false,"withStd":true,"outputCol":"fitur","inputCol":"fitur_mentah"},"defaultParamMap":{"withMean":false,"withStd":true,"outputCol":"StandardScaler_f472c93fdb81__output"}}
