@@ -1,4 +1,4 @@
-streamlit==<versi di laptop Anda>
-plotly==<versi di laptop Anda>
+streamlit
+plotly
 pandas
 pyarrow
